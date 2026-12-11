@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "world": {
+   "x": -60,
+   "y": -60,
+   "w": 1520,
+   "h": 1336
+  },
+  "views": [
+   {
+    "id": "overview",
+    "name": "Everything",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 1520,
+     "h": 1336
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot0",
+    "name": "Each group's peak, one dot per dataset",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 1520,
+     "h": 1336
+    },
+    "transition": "zoom"
+   }
+  ],
+  "sc": {
+   "format": "sc-canvas",
+   "version": 1,
+   "made_by": "axis-order on gastruloid-seqfish",
+   "expect": {}
+  }
+ },
+ "layers": [
+  {
+   "id": "plot0",
+   "type": "vector-edit",
+   "title": "Each group's peak, one dot per dataset",
+   "config": {
+    "title": "Each group's peak, one dot per dataset",
+    "doc": {
+     "meta": {
+      "title": "Each group's peak, one dot per dataset",
+      "width": 1400,
+      "height": 1216
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot0_a",
+       "label": "Each group's peak, one dot per dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-strip",
+         "id": "plot00",
+         "children": [],
+         "properties": {
+          "x": "0",
+          "y": "0",
+          "width": "1400",
+          "height": "1216",
+          "values": "{\"v\": {\"x\": {\"db\": \"peaks\", \"label\": \"peak\"}, \"group\": {\"db\": \"peaks\", \"label\": \"group\"}}, \"s\": {\"median\": \"marked\", \"order\": \"as in the table\", \"minN\": 3}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "about",
+   "type": "vector-edit",
+   "title": "Order along an axis",
+   "config": {
+    "title": "Order along an axis",
+    "doc": {
+     "meta": {
+      "title": "Order along an axis",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "about_a",
+       "label": "Order along an axis",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "about0",
+         "children": [],
+         "properties": {
+          "kind": "note",
+          "dock": "tl",
+          "label": "Order along an axis",
+          "text": "## What it measures\n\nEach group's peak along ap_position in each dataset: the maximum of a smoothed density of its units' positions (Gaussian, Scott's bandwidth). Ranked within each dataset; Kendall's W says how well the 26 datasets with every group agree on the order (1: the same everywhere).\n\n## Here\n\nW = 0.8331 Order: nmp, presomitic mesoderm, spinal cord, endoderm, differentiation front, cardiac mesoderm, somite, paraxial mesoderm, endothelium.\n\naxis-order \u00b7 gastruloid-seqfish \u00b7 column=ap_position \u00b7 groups=cell_type",
+          "folded": "true",
+          "x": "0",
+          "y": "0"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

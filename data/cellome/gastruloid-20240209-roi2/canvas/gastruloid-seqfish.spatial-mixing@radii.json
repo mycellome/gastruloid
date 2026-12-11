@@ -1,0 +1,5471 @@
+{
+ "meta": {
+  "world": {
+   "x": -60,
+   "y": -60,
+   "w": 10876,
+   "h": 6610
+  },
+  "views": [
+   {
+    "id": "overview",
+    "name": "Everything",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 10876,
+     "h": 6610
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "fig0",
+    "name": "Mixing index per dataset",
+    "rect": {
+     "x": 3556,
+     "y": -60,
+     "w": 1520,
+     "h": 436
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "fig1",
+    "name": "Median mixing index by radius",
+    "rect": {
+     "x": 4991,
+     "y": -60,
+     "w": 1520,
+     "h": 662
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot0",
+    "name": "Exposure, pooled",
+    "rect": {
+     "x": 6426,
+     "y": -60,
+     "w": 1520,
+     "h": 1400
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot1",
+    "name": "Mixing index at the radius picked",
+    "rect": {
+     "x": 7861,
+     "y": -60,
+     "w": 1520,
+     "h": 707
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot2",
+    "name": "One pair in each dataset",
+    "rect": {
+     "x": 9296,
+     "y": -60,
+     "w": 1520,
+     "h": 1712
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "one",
+    "name": "One dataset, large",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 3648,
+     "h": 3670
+    },
+    "transition": "zoom",
+    "notes": "the dataset picked in the Dataset list (top right), as one large map"
+   },
+   {
+    "id": "m0",
+    "name": "20240209-roi2",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m1",
+    "name": "20240924-roi10",
+    "rect": {
+     "x": 876,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m2",
+    "name": "20240924-roi12",
+    "rect": {
+     "x": 1812,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m3",
+    "name": "20240924-roi13",
+    "rect": {
+     "x": 2748,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m4",
+    "name": "20240924-roi6",
+    "rect": {
+     "x": -60,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m5",
+    "name": "20240924-roi7",
+    "rect": {
+     "x": 876,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m6",
+    "name": "20240924-roi8",
+    "rect": {
+     "x": 1812,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m7",
+    "name": "20240924-roi9",
+    "rect": {
+     "x": 2748,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m8",
+    "name": "20250507-roi1",
+    "rect": {
+     "x": -60,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m9",
+    "name": "20250507-roi10",
+    "rect": {
+     "x": 876,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m10",
+    "name": "20250507-roi11",
+    "rect": {
+     "x": 1812,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m11",
+    "name": "20250507-roi12",
+    "rect": {
+     "x": 2748,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m12",
+    "name": "20250507-roi13",
+    "rect": {
+     "x": -60,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m13",
+    "name": "20250507-roi14",
+    "rect": {
+     "x": 876,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m14",
+    "name": "20250507-roi15",
+    "rect": {
+     "x": 1812,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m15",
+    "name": "20250507-roi16",
+    "rect": {
+     "x": 2748,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m16",
+    "name": "20250507-roi17",
+    "rect": {
+     "x": -60,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m17",
+    "name": "20250507-roi18",
+    "rect": {
+     "x": 876,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m18",
+    "name": "20250507-roi2",
+    "rect": {
+     "x": 1812,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m19",
+    "name": "20250507-roi3",
+    "rect": {
+     "x": 2748,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m20",
+    "name": "20250507-roi4",
+    "rect": {
+     "x": -60,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m21",
+    "name": "20250507-roi5",
+    "rect": {
+     "x": 876,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m22",
+    "name": "20250507-roi6",
+    "rect": {
+     "x": 1812,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m23",
+    "name": "20250507-roi7",
+    "rect": {
+     "x": 2748,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m24",
+    "name": "20250507-roi8",
+    "rect": {
+     "x": -60,
+     "y": 5688,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m25",
+    "name": "20250507-roi9",
+    "rect": {
+     "x": 876,
+     "y": 5688,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   }
+  ],
+  "sc": {
+   "format": "sc-canvas",
+   "version": 1,
+   "made_by": "spatial-mixing on gastruloid-seqfish",
+   "expect": {
+    "m0": {
+     "x": 0,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m1": {
+     "x": 936,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m2": {
+     "x": 1872,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m3": {
+     "x": 2808,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m4": {
+     "x": 0,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m5": {
+     "x": 936,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m6": {
+     "x": 1872,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m7": {
+     "x": 2808,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m8": {
+     "x": 0,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m9": {
+     "x": 936,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m10": {
+     "x": 1872,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m11": {
+     "x": 2808,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m12": {
+     "x": 0,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m13": {
+     "x": 936,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m14": {
+     "x": 1872,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m15": {
+     "x": 2808,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m16": {
+     "x": 0,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m17": {
+     "x": 936,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m18": {
+     "x": 1872,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m19": {
+     "x": 2808,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m20": {
+     "x": 0,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m21": {
+     "x": 936,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m22": {
+     "x": 1872,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m23": {
+     "x": 2808,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m24": {
+     "x": 0,
+     "y": 5748,
+     "w": 720,
+     "h": 742
+    },
+    "m25": {
+     "x": 936,
+     "y": 5748,
+     "w": 720,
+     "h": 742
+    },
+    "fig0": {
+     "x": 3616,
+     "y": 0,
+     "w": 1400,
+     "h": 316
+    },
+    "fig1": {
+     "x": 5051,
+     "y": 0,
+     "w": 1400,
+     "h": 542
+    }
+   }
+  },
+  "globals": {
+   "variables": [
+    {
+     "name": "dataset",
+     "type": "string",
+     "value": "All maps"
+    },
+    {
+     "name": "radius",
+     "type": "number",
+     "value": 43.0
+    },
+    {
+     "name": "type",
+     "type": "string",
+     "value": "cardiac_mesoderm"
+    },
+    {
+     "name": "neighbour",
+     "type": "string",
+     "value": "differentiation_front"
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "id": "m0",
+   "type": "cell-embedding",
+   "title": "20240209-roi2",
+   "config": {
+    "title": "20240209-roi2",
+    "cells": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240209-roi2",
+    "column": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m1",
+   "type": "cell-embedding",
+   "title": "20240924-roi10",
+   "config": {
+    "title": "20240924-roi10",
+    "cells": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi10",
+    "column": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m2",
+   "type": "cell-embedding",
+   "title": "20240924-roi12",
+   "config": {
+    "title": "20240924-roi12",
+    "cells": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi12",
+    "column": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m3",
+   "type": "cell-embedding",
+   "title": "20240924-roi13",
+   "config": {
+    "title": "20240924-roi13",
+    "cells": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi13",
+    "column": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m4",
+   "type": "cell-embedding",
+   "title": "20240924-roi6",
+   "config": {
+    "title": "20240924-roi6",
+    "cells": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi6",
+    "column": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m5",
+   "type": "cell-embedding",
+   "title": "20240924-roi7",
+   "config": {
+    "title": "20240924-roi7",
+    "cells": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi7",
+    "column": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m6",
+   "type": "cell-embedding",
+   "title": "20240924-roi8",
+   "config": {
+    "title": "20240924-roi8",
+    "cells": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi8",
+    "column": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m7",
+   "type": "cell-embedding",
+   "title": "20240924-roi9",
+   "config": {
+    "title": "20240924-roi9",
+    "cells": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi9",
+    "column": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m8",
+   "type": "cell-embedding",
+   "title": "20250507-roi1",
+   "config": {
+    "title": "20250507-roi1",
+    "cells": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi1",
+    "column": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m9",
+   "type": "cell-embedding",
+   "title": "20250507-roi10",
+   "config": {
+    "title": "20250507-roi10",
+    "cells": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi10",
+    "column": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m10",
+   "type": "cell-embedding",
+   "title": "20250507-roi11",
+   "config": {
+    "title": "20250507-roi11",
+    "cells": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi11",
+    "column": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m11",
+   "type": "cell-embedding",
+   "title": "20250507-roi12",
+   "config": {
+    "title": "20250507-roi12",
+    "cells": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi12",
+    "column": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m12",
+   "type": "cell-embedding",
+   "title": "20250507-roi13",
+   "config": {
+    "title": "20250507-roi13",
+    "cells": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi13",
+    "column": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m13",
+   "type": "cell-embedding",
+   "title": "20250507-roi14",
+   "config": {
+    "title": "20250507-roi14",
+    "cells": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi14",
+    "column": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m14",
+   "type": "cell-embedding",
+   "title": "20250507-roi15",
+   "config": {
+    "title": "20250507-roi15",
+    "cells": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi15",
+    "column": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m15",
+   "type": "cell-embedding",
+   "title": "20250507-roi16",
+   "config": {
+    "title": "20250507-roi16",
+    "cells": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi16",
+    "column": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m16",
+   "type": "cell-embedding",
+   "title": "20250507-roi17",
+   "config": {
+    "title": "20250507-roi17",
+    "cells": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi17",
+    "column": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m17",
+   "type": "cell-embedding",
+   "title": "20250507-roi18",
+   "config": {
+    "title": "20250507-roi18",
+    "cells": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi18",
+    "column": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m18",
+   "type": "cell-embedding",
+   "title": "20250507-roi2",
+   "config": {
+    "title": "20250507-roi2",
+    "cells": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi2",
+    "column": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m19",
+   "type": "cell-embedding",
+   "title": "20250507-roi3",
+   "config": {
+    "title": "20250507-roi3",
+    "cells": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi3",
+    "column": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m20",
+   "type": "cell-embedding",
+   "title": "20250507-roi4",
+   "config": {
+    "title": "20250507-roi4",
+    "cells": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi4",
+    "column": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m21",
+   "type": "cell-embedding",
+   "title": "20250507-roi5",
+   "config": {
+    "title": "20250507-roi5",
+    "cells": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi5",
+    "column": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m22",
+   "type": "cell-embedding",
+   "title": "20250507-roi6",
+   "config": {
+    "title": "20250507-roi6",
+    "cells": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi6",
+    "column": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m23",
+   "type": "cell-embedding",
+   "title": "20250507-roi7",
+   "config": {
+    "title": "20250507-roi7",
+    "cells": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi7",
+    "column": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m24",
+   "type": "cell-embedding",
+   "title": "20250507-roi8",
+   "config": {
+    "title": "20250507-roi8",
+    "cells": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 5748,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi8",
+    "column": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m25",
+   "type": "cell-embedding",
+   "title": "20250507-roi9",
+   "config": {
+    "title": "20250507-roi9",
+    "cells": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 5748,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi9",
+    "column": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m0_one",
+   "type": "cell-embedding",
+   "title": "20240209-roi2",
+   "config": {
+    "title": "20240209-roi2",
+    "cells": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240209-roi2",
+    "column": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240209-roi2"
+   }
+  },
+  {
+   "id": "m1_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi10",
+   "config": {
+    "title": "20240924-roi10",
+    "cells": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi10",
+    "column": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi10"
+   }
+  },
+  {
+   "id": "m2_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi12",
+   "config": {
+    "title": "20240924-roi12",
+    "cells": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi12",
+    "column": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi12"
+   }
+  },
+  {
+   "id": "m3_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi13",
+   "config": {
+    "title": "20240924-roi13",
+    "cells": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi13",
+    "column": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi13"
+   }
+  },
+  {
+   "id": "m4_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi6",
+   "config": {
+    "title": "20240924-roi6",
+    "cells": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi6",
+    "column": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi6"
+   }
+  },
+  {
+   "id": "m5_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi7",
+   "config": {
+    "title": "20240924-roi7",
+    "cells": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi7",
+    "column": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi7"
+   }
+  },
+  {
+   "id": "m6_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi8",
+   "config": {
+    "title": "20240924-roi8",
+    "cells": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi8",
+    "column": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi8"
+   }
+  },
+  {
+   "id": "m7_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi9",
+   "config": {
+    "title": "20240924-roi9",
+    "cells": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi9",
+    "column": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi9"
+   }
+  },
+  {
+   "id": "m8_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi1",
+   "config": {
+    "title": "20250507-roi1",
+    "cells": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi1",
+    "column": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi1"
+   }
+  },
+  {
+   "id": "m9_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi10",
+   "config": {
+    "title": "20250507-roi10",
+    "cells": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi10",
+    "column": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi10"
+   }
+  },
+  {
+   "id": "m10_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi11",
+   "config": {
+    "title": "20250507-roi11",
+    "cells": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi11",
+    "column": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi11"
+   }
+  },
+  {
+   "id": "m11_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi12",
+   "config": {
+    "title": "20250507-roi12",
+    "cells": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi12",
+    "column": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi12"
+   }
+  },
+  {
+   "id": "m12_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi13",
+   "config": {
+    "title": "20250507-roi13",
+    "cells": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi13",
+    "column": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi13"
+   }
+  },
+  {
+   "id": "m13_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi14",
+   "config": {
+    "title": "20250507-roi14",
+    "cells": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi14",
+    "column": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi14"
+   }
+  },
+  {
+   "id": "m14_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi15",
+   "config": {
+    "title": "20250507-roi15",
+    "cells": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi15",
+    "column": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi15"
+   }
+  },
+  {
+   "id": "m15_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi16",
+   "config": {
+    "title": "20250507-roi16",
+    "cells": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi16",
+    "column": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi16"
+   }
+  },
+  {
+   "id": "m16_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi17",
+   "config": {
+    "title": "20250507-roi17",
+    "cells": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi17",
+    "column": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi17"
+   }
+  },
+  {
+   "id": "m17_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi18",
+   "config": {
+    "title": "20250507-roi18",
+    "cells": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi18",
+    "column": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi18"
+   }
+  },
+  {
+   "id": "m18_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi2",
+   "config": {
+    "title": "20250507-roi2",
+    "cells": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi2",
+    "column": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi2"
+   }
+  },
+  {
+   "id": "m19_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi3",
+   "config": {
+    "title": "20250507-roi3",
+    "cells": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi3",
+    "column": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi3"
+   }
+  },
+  {
+   "id": "m20_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi4",
+   "config": {
+    "title": "20250507-roi4",
+    "cells": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi4",
+    "column": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi4"
+   }
+  },
+  {
+   "id": "m21_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi5",
+   "config": {
+    "title": "20250507-roi5",
+    "cells": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi5",
+    "column": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi5"
+   }
+  },
+  {
+   "id": "m22_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi6",
+   "config": {
+    "title": "20250507-roi6",
+    "cells": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi6",
+    "column": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi6"
+   }
+  },
+  {
+   "id": "m23_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi7",
+   "config": {
+    "title": "20250507-roi7",
+    "cells": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi7",
+    "column": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi7"
+   }
+  },
+  {
+   "id": "m24_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi8",
+   "config": {
+    "title": "20250507-roi8",
+    "cells": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi8",
+    "column": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi8"
+   }
+  },
+  {
+   "id": "m25_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi9",
+   "config": {
+    "title": "20250507-roi9",
+    "cells": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi9",
+    "column": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi9"
+   }
+  },
+  {
+   "id": "dataset_switch",
+   "type": "vector-edit",
+   "title": "Dataset",
+   "config": {
+    "title": "Dataset",
+    "doc": {
+     "meta": {
+      "title": "Dataset",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "dataset_a",
+       "label": "Dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "dataset_pick",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "dataset",
+          "label": "Dataset",
+          "options": "All maps\n20240209-roi2\n20240924-roi10\n20240924-roi12\n20240924-roi13\n20240924-roi6\n20240924-roi7\n20240924-roi8\n20240924-roi9\n20250507-roi1\n20250507-roi10\n20250507-roi11\n20250507-roi12\n20250507-roi13\n20250507-roi14\n20250507-roi15\n20250507-roi16\n20250507-roi17\n20250507-roi18\n20250507-roi2\n20250507-roi3\n20250507-roi4\n20250507-roi5\n20250507-roi6\n20250507-roi7\n20250507-roi8\n20250507-roi9",
+          "dock": "tr",
+          "x": "0",
+          "y": "0"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "fig0",
+   "type": "vector-edit",
+   "title": "Mixing index per dataset",
+   "config": {
+    "title": "Mixing index per dataset",
+    "doc": {
+     "meta": {
+      "title": "Mixing index per dataset",
+      "width": 5016,
+      "height": 316
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "fig0_a",
+       "label": "Mixing index per dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "rect",
+         "id": "fig0c",
+         "children": [],
+         "properties": {
+          "x": "3616",
+          "y": "0",
+          "width": "1400",
+          "height": "316",
+          "fill": "#ffffff",
+          "stroke": "#d0d4da",
+          "stroke-width": "2",
+          "rx": "4"
+         }
+        },
+        {
+         "tagName": "g",
+         "id": "fig0g",
+         "properties": {
+          "transform": "translate(3642.86,6.00) scale(2.17143)",
+          "font-family": "sans-serif"
+         },
+         "children": [
+          {
+           "tagName": "rect",
+           "id": "fig01",
+           "properties": {
+            "data-role": "surface",
+            "width": "620",
+            "height": "140",
+            "fill": "white"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig02",
+           "properties": {
+            "data-role": "title",
+            "x": "8",
+            "y": "16",
+            "font-size": "11",
+            "text-anchor": "start",
+            "font-weight": "bold"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "Mixing index per dataset (r = 43)"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig03",
+           "properties": {
+            "x1": "556.9",
+            "x2": "556.9",
+            "y1": "28",
+            "y2": "96",
+            "stroke": "#999",
+            "stroke-dasharray": "3 3"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig04",
+           "properties": {
+            "data-role": "label",
+            "x": "556.9230769230769",
+            "y": "26",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "random"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig05",
+           "properties": {
+            "x1": "40",
+            "x2": "600",
+            "y1": "98",
+            "y2": "98",
+            "stroke": "#bbb"
+           },
+           "children": []
+          },
+          {
+           "tagName": "line",
+           "id": "fig06",
+           "properties": {
+            "x1": "40.0",
+            "x2": "40.0",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig07",
+           "properties": {
+            "data-role": "tick",
+            "x": "40.0",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.6"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig08",
+           "properties": {
+            "x1": "126.2",
+            "x2": "126.2",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig09",
+           "properties": {
+            "data-role": "tick",
+            "x": "126.15384615384613",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.5"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig010",
+           "properties": {
+            "x1": "212.3",
+            "x2": "212.3",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig011",
+           "properties": {
+            "data-role": "tick",
+            "x": "212.30769230769226",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.4"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig012",
+           "properties": {
+            "x1": "298.5",
+            "x2": "298.5",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig013",
+           "properties": {
+            "data-role": "tick",
+            "x": "298.46153846153845",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.3"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig014",
+           "properties": {
+            "x1": "384.6",
+            "x2": "384.6",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig015",
+           "properties": {
+            "data-role": "tick",
+            "x": "384.6153846153846",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.2"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig016",
+           "properties": {
+            "x1": "470.8",
+            "x2": "470.8",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig017",
+           "properties": {
+            "data-role": "tick",
+            "x": "470.7692307692307",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.1"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig018",
+           "properties": {
+            "x1": "556.9",
+            "x2": "556.9",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig019",
+           "properties": {
+            "data-role": "tick",
+            "x": "556.9230769230769",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "0.0"
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig021",
+           "properties": {
+            "data-role": "point",
+            "cx": "122.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig021",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi5: -0.505"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig023",
+           "properties": {
+            "data-role": "point",
+            "cx": "157.1",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig023",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi4: -0.464"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig025",
+           "properties": {
+            "data-role": "point",
+            "cx": "157.8",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig025",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi2: -0.463"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig027",
+           "properties": {
+            "data-role": "point",
+            "cx": "174.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig027",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi1: -0.445"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig029",
+           "properties": {
+            "data-role": "point",
+            "cx": "178.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig029",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi15: -0.440"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig031",
+           "properties": {
+            "data-role": "point",
+            "cx": "186.9",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig031",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi6: -0.429"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig033",
+           "properties": {
+            "data-role": "point",
+            "cx": "190.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig033",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi9: -0.426"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig035",
+           "properties": {
+            "data-role": "point",
+            "cx": "194.8",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig035",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi13: -0.420"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig037",
+           "properties": {
+            "data-role": "point",
+            "cx": "196.6",
+            "cy": "58",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig037",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi11: -0.418"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig039",
+           "properties": {
+            "data-role": "point",
+            "cx": "199.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig039",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi8: -0.415"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig041",
+           "properties": {
+            "data-role": "point",
+            "cx": "217.4",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig041",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi12: -0.394"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig043",
+           "properties": {
+            "data-role": "point",
+            "cx": "226.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig043",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi7: -0.384"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig045",
+           "properties": {
+            "data-role": "point",
+            "cx": "227.3",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig045",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi16: -0.383"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig047",
+           "properties": {
+            "data-role": "point",
+            "cx": "236.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig047",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi10: -0.372"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig049",
+           "properties": {
+            "data-role": "point",
+            "cx": "240.6",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig049",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi6: -0.367"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig051",
+           "properties": {
+            "data-role": "point",
+            "cx": "240.8",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig051",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi10: -0.367"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig053",
+           "properties": {
+            "data-role": "point",
+            "cx": "241.6",
+            "cy": "58",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig053",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi17: -0.366"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig055",
+           "properties": {
+            "data-role": "point",
+            "cx": "244.2",
+            "cy": "48",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig055",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi14: -0.363"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig057",
+           "properties": {
+            "data-role": "point",
+            "cx": "247.4",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig057",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi18: -0.359"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig059",
+           "properties": {
+            "data-role": "point",
+            "cx": "260.3",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig059",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi3: -0.344"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig061",
+           "properties": {
+            "data-role": "point",
+            "cx": "293.3",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig061",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi8: -0.306"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig063",
+           "properties": {
+            "data-role": "point",
+            "cx": "295.5",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig063",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi13: -0.303"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig065",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.6",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig065",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi12: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig067",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.7",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig067",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240209-roi2: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig069",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.9",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig069",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi9: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig071",
+           "properties": {
+            "data-role": "point",
+            "cx": "361.6",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig071",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi7: -0.227"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig072",
+           "properties": {
+            "data-role": "label",
+            "x": "40",
+            "y": "130",
+            "font-size": "9",
+            "text-anchor": "start"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u2190 types more clustered"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig073",
+           "properties": {
+            "data-role": "label",
+            "x": "600",
+            "y": "130",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "more mixed \u2192"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "fig1",
+   "type": "vector-edit",
+   "title": "Median mixing index by radius",
+   "config": {
+    "title": "Median mixing index by radius",
+    "doc": {
+     "meta": {
+      "title": "Median mixing index by radius",
+      "width": 6451,
+      "height": 542
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "fig1_a",
+       "label": "Median mixing index by radius",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "rect",
+         "id": "fig1c",
+         "children": [],
+         "properties": {
+          "x": "5051",
+          "y": "0",
+          "width": "1400",
+          "height": "542",
+          "fill": "#ffffff",
+          "stroke": "#d0d4da",
+          "stroke-width": "2",
+          "rx": "6"
+         }
+        },
+        {
+         "tagName": "g",
+         "id": "fig1g",
+         "properties": {
+          "transform": "translate(5079.33,11.00) scale(2.16667)",
+          "font-family": "sans-serif"
+         },
+         "children": [
+          {
+           "tagName": "rect",
+           "id": "fig11",
+           "properties": {
+            "data-role": "surface",
+            "width": "620",
+            "height": "240",
+            "fill": "white"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig12",
+           "properties": {
+            "data-role": "title",
+            "x": "8",
+            "y": "16",
+            "font-size": "11",
+            "text-anchor": "start",
+            "font-weight": "bold"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "Median mixing index over the datasets, by radius"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig13",
+           "properties": {
+            "x1": "48",
+            "x2": "600",
+            "y1": "41.7",
+            "y2": "41.7",
+            "stroke": "#999",
+            "stroke-dasharray": "3 3"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig14",
+           "properties": {
+            "data-role": "label",
+            "x": "600",
+            "y": "37.72413793103448",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "random"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig15",
+           "properties": {
+            "x1": "48",
+            "x2": "600",
+            "y1": "200",
+            "y2": "200",
+            "stroke": "#bbb"
+           },
+           "children": []
+          },
+          {
+           "tagName": "line",
+           "id": "fig16",
+           "properties": {
+            "x1": "48.0",
+            "x2": "48.0",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig17",
+           "properties": {
+            "data-role": "tick",
+            "x": "48.0",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "5"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig18",
+           "properties": {
+            "x1": "98.2",
+            "x2": "98.2",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig19",
+           "properties": {
+            "data-role": "tick",
+            "x": "98.18181818181819",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "10"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig110",
+           "properties": {
+            "x1": "148.4",
+            "x2": "148.4",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig111",
+           "properties": {
+            "data-role": "tick",
+            "x": "148.36363636363637",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "15"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig112",
+           "properties": {
+            "x1": "198.5",
+            "x2": "198.5",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig113",
+           "properties": {
+            "data-role": "tick",
+            "x": "198.54545454545453",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "20"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig114",
+           "properties": {
+            "x1": "248.7",
+            "x2": "248.7",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig115",
+           "properties": {
+            "data-role": "tick",
+            "x": "248.72727272727272",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "25"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig116",
+           "properties": {
+            "x1": "298.9",
+            "x2": "298.9",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig117",
+           "properties": {
+            "data-role": "tick",
+            "x": "298.9090909090909",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "30"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig118",
+           "properties": {
+            "x1": "349.1",
+            "x2": "349.1",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig119",
+           "properties": {
+            "data-role": "tick",
+            "x": "349.09090909090907",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "35"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig120",
+           "properties": {
+            "x1": "399.3",
+            "x2": "399.3",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig121",
+           "properties": {
+            "data-role": "tick",
+            "x": "399.27272727272725",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "40"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig122",
+           "properties": {
+            "x1": "449.5",
+            "x2": "449.5",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig123",
+           "properties": {
+            "data-role": "tick",
+            "x": "449.45454545454544",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "45"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig124",
+           "properties": {
+            "x1": "499.6",
+            "x2": "499.6",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig125",
+           "properties": {
+            "data-role": "tick",
+            "x": "499.6363636363637",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "50"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig126",
+           "properties": {
+            "x1": "549.8",
+            "x2": "549.8",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig127",
+           "properties": {
+            "data-role": "tick",
+            "x": "549.8181818181818",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "55"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig128",
+           "properties": {
+            "x1": "600.0",
+            "x2": "600.0",
+            "y1": "200",
+            "y2": "204",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig129",
+           "properties": {
+            "data-role": "tick",
+            "x": "600.0",
+            "y": "215",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "60"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig130",
+           "properties": {
+            "data-role": "label",
+            "x": "324.0",
+            "y": "234",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "radius"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig131",
+           "properties": {
+            "data-role": "tick",
+            "x": "42",
+            "y": "190.86666299877584",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u22120.5"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig132",
+           "properties": {
+            "data-role": "tick",
+            "x": "42",
+            "y": "161.63815798522756",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u22120.4"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig133",
+           "properties": {
+            "data-role": "tick",
+            "x": "42",
+            "y": "132.4096529716793",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u22120.3"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig134",
+           "properties": {
+            "data-role": "tick",
+            "x": "42",
+            "y": "103.18114795813102",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u22120.2"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig135",
+           "properties": {
+            "data-role": "tick",
+            "x": "42",
+            "y": "73.95264294458275",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u22120.1"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig136",
+           "properties": {
+            "x1": "429.4",
+            "x2": "429.4",
+            "y1": "30",
+            "y2": "200",
+            "stroke": "#bbb"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig137",
+           "properties": {
+            "data-role": "label",
+            "x": "433.3818181818182",
+            "y": "194",
+            "font-size": "9",
+            "text-anchor": "start"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "this run: 43"
+            }
+           ]
+          },
+          {
+           "tagName": "path",
+           "id": "fig138",
+           "properties": {
+            "d": "M48.0,188.3 L58.0,186.9 L68.1,181.9 L78.1,181.2 L88.1,180.9 L98.2,179.9 L108.2,179.6 L118.3,178.8 L128.3,177.1 L138.3,176.0 L148.4,175.3 L158.4,173.9 L168.4,172.1 L178.5,171.1 L188.5,170.2 L198.5,169.7 L208.6,169.4 L218.6,168.4 L228.7,167.7 L238.7,166.6 L248.7,165.4 L258.8,164.7 L268.8,163.4 L278.8,162.8 L288.9,161.9 L298.9,161.1 L308.9,160.2 L319.0,159.5 L329.0,158.9 L339.1,158.2 L349.1,157.3 L359.1,156.5 L369.2,156.0 L379.2,155.4 L389.2,154.9 L399.3,154.1 L409.3,153.4 L419.3,152.6 L429.4,152.1 L439.4,151.5 L449.5,150.9 L459.5,150.4 L469.5,150.0 L479.6,149.1 L489.6,148.4 L499.6,147.8 L509.7,147.1 L519.7,146.6 L529.7,146.1 L539.8,145.6 L549.8,145.2 L559.9,144.7 L569.9,144.2 L579.9,143.8 L590.0,143.4 L600.0,143.0",
+            "fill": "none",
+            "stroke": "#4c78a8",
+            "stroke-width": "2.2"
+           },
+           "children": []
+          },
+          {
+           "tagName": "circle",
+           "id": "fig140",
+           "properties": {
+            "data-role": "point",
+            "cx": "48.0",
+            "cy": "188.3",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig140",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 5: median -0.501"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig142",
+           "properties": {
+            "data-role": "point",
+            "cx": "58.0",
+            "cy": "186.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig142",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 6: median -0.497"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig144",
+           "properties": {
+            "data-role": "point",
+            "cx": "68.1",
+            "cy": "181.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig144",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 7: median -0.480"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig146",
+           "properties": {
+            "data-role": "point",
+            "cx": "78.1",
+            "cy": "181.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig146",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 8: median -0.477"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig148",
+           "properties": {
+            "data-role": "point",
+            "cx": "88.1",
+            "cy": "180.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig148",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 9: median -0.476"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig150",
+           "properties": {
+            "data-role": "point",
+            "cx": "98.2",
+            "cy": "179.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig150",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 10: median -0.473"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig152",
+           "properties": {
+            "data-role": "point",
+            "cx": "108.2",
+            "cy": "179.6",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig152",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 11: median -0.472"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig154",
+           "properties": {
+            "data-role": "point",
+            "cx": "118.3",
+            "cy": "178.8",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig154",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 12: median -0.469"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig156",
+           "properties": {
+            "data-role": "point",
+            "cx": "128.3",
+            "cy": "177.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig156",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 13: median -0.463"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig158",
+           "properties": {
+            "data-role": "point",
+            "cx": "138.3",
+            "cy": "176.0",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig158",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 14: median -0.459"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig160",
+           "properties": {
+            "data-role": "point",
+            "cx": "148.4",
+            "cy": "175.3",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig160",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 15: median -0.457"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig162",
+           "properties": {
+            "data-role": "point",
+            "cx": "158.4",
+            "cy": "173.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig162",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 16: median -0.452"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig164",
+           "properties": {
+            "data-role": "point",
+            "cx": "168.4",
+            "cy": "172.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig164",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 17: median -0.446"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig166",
+           "properties": {
+            "data-role": "point",
+            "cx": "178.5",
+            "cy": "171.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig166",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 18: median -0.443"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig168",
+           "properties": {
+            "data-role": "point",
+            "cx": "188.5",
+            "cy": "170.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig168",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 19: median -0.439"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig170",
+           "properties": {
+            "data-role": "point",
+            "cx": "198.5",
+            "cy": "169.7",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig170",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 20: median -0.438"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig172",
+           "properties": {
+            "data-role": "point",
+            "cx": "208.6",
+            "cy": "169.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig172",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 21: median -0.437"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig174",
+           "properties": {
+            "data-role": "point",
+            "cx": "218.6",
+            "cy": "168.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig174",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 22: median -0.433"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig176",
+           "properties": {
+            "data-role": "point",
+            "cx": "228.7",
+            "cy": "167.7",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig176",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 23: median -0.431"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig178",
+           "properties": {
+            "data-role": "point",
+            "cx": "238.7",
+            "cy": "166.6",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig178",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 24: median -0.427"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig180",
+           "properties": {
+            "data-role": "point",
+            "cx": "248.7",
+            "cy": "165.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig180",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 25: median -0.423"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig182",
+           "properties": {
+            "data-role": "point",
+            "cx": "258.8",
+            "cy": "164.7",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig182",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 26: median -0.421"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig184",
+           "properties": {
+            "data-role": "point",
+            "cx": "268.8",
+            "cy": "163.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig184",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 27: median -0.416"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig186",
+           "properties": {
+            "data-role": "point",
+            "cx": "278.8",
+            "cy": "162.8",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig186",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 28: median -0.414"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig188",
+           "properties": {
+            "data-role": "point",
+            "cx": "288.9",
+            "cy": "161.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig188",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 29: median -0.411"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig190",
+           "properties": {
+            "data-role": "point",
+            "cx": "298.9",
+            "cy": "161.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig190",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 30: median -0.408"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig192",
+           "properties": {
+            "data-role": "point",
+            "cx": "308.9",
+            "cy": "160.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig192",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 31: median -0.405"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig194",
+           "properties": {
+            "data-role": "point",
+            "cx": "319.0",
+            "cy": "159.5",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig194",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 32: median -0.403"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig196",
+           "properties": {
+            "data-role": "point",
+            "cx": "329.0",
+            "cy": "158.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig196",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 33: median -0.401"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig198",
+           "properties": {
+            "data-role": "point",
+            "cx": "339.1",
+            "cy": "158.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig198",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 34: median -0.398"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1100",
+           "properties": {
+            "data-role": "point",
+            "cx": "349.1",
+            "cy": "157.3",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1100",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 35: median -0.395"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1102",
+           "properties": {
+            "data-role": "point",
+            "cx": "359.1",
+            "cy": "156.5",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1102",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 36: median -0.393"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1104",
+           "properties": {
+            "data-role": "point",
+            "cx": "369.2",
+            "cy": "156.0",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1104",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 37: median -0.391"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1106",
+           "properties": {
+            "data-role": "point",
+            "cx": "379.2",
+            "cy": "155.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1106",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 38: median -0.389"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1108",
+           "properties": {
+            "data-role": "point",
+            "cx": "389.2",
+            "cy": "154.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1108",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 39: median -0.387"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1110",
+           "properties": {
+            "data-role": "point",
+            "cx": "399.3",
+            "cy": "154.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1110",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 40: median -0.385"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1112",
+           "properties": {
+            "data-role": "point",
+            "cx": "409.3",
+            "cy": "153.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1112",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 41: median -0.382"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1114",
+           "properties": {
+            "data-role": "point",
+            "cx": "419.3",
+            "cy": "152.6",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1114",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 42: median -0.379"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1116",
+           "properties": {
+            "data-role": "point",
+            "cx": "429.4",
+            "cy": "152.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1116",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 43: median -0.378"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1118",
+           "properties": {
+            "data-role": "point",
+            "cx": "439.4",
+            "cy": "151.5",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1118",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 44: median -0.376"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1120",
+           "properties": {
+            "data-role": "point",
+            "cx": "449.5",
+            "cy": "150.9",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1120",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 45: median -0.373"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1122",
+           "properties": {
+            "data-role": "point",
+            "cx": "459.5",
+            "cy": "150.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1122",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 46: median -0.372"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1124",
+           "properties": {
+            "data-role": "point",
+            "cx": "469.5",
+            "cy": "150.0",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1124",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 47: median -0.370"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1126",
+           "properties": {
+            "data-role": "point",
+            "cx": "479.6",
+            "cy": "149.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1126",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 48: median -0.367"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1128",
+           "properties": {
+            "data-role": "point",
+            "cx": "489.6",
+            "cy": "148.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1128",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 49: median -0.365"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1130",
+           "properties": {
+            "data-role": "point",
+            "cx": "499.6",
+            "cy": "147.8",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1130",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 50: median -0.363"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1132",
+           "properties": {
+            "data-role": "point",
+            "cx": "509.7",
+            "cy": "147.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1132",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 51: median -0.361"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1134",
+           "properties": {
+            "data-role": "point",
+            "cx": "519.7",
+            "cy": "146.6",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1134",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 52: median -0.359"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1136",
+           "properties": {
+            "data-role": "point",
+            "cx": "529.7",
+            "cy": "146.1",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1136",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 53: median -0.357"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1138",
+           "properties": {
+            "data-role": "point",
+            "cx": "539.8",
+            "cy": "145.6",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1138",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 54: median -0.355"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1140",
+           "properties": {
+            "data-role": "point",
+            "cx": "549.8",
+            "cy": "145.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1140",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 55: median -0.354"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1142",
+           "properties": {
+            "data-role": "point",
+            "cx": "559.9",
+            "cy": "144.7",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1142",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 56: median -0.352"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1144",
+           "properties": {
+            "data-role": "point",
+            "cx": "569.9",
+            "cy": "144.2",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1144",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 57: median -0.351"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1146",
+           "properties": {
+            "data-role": "point",
+            "cx": "579.9",
+            "cy": "143.8",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1146",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 58: median -0.349"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1148",
+           "properties": {
+            "data-role": "point",
+            "cx": "590.0",
+            "cy": "143.4",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1148",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 59: median -0.348"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig1150",
+           "properties": {
+            "data-role": "point",
+            "cx": "600.0",
+            "cy": "143.0",
+            "r": "2.6",
+            "fill": "#4c78a8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig1150",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "r = 60: median -0.347"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "plot0",
+   "type": "vector-edit",
+   "title": "Exposure, pooled",
+   "config": {
+    "title": "Exposure, pooled",
+    "doc": {
+     "meta": {
+      "title": "Exposure, pooled",
+      "width": 7886,
+      "height": 1280
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot0_a",
+       "label": "Exposure, pooled",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-sorted-heatmap",
+         "id": "plot00",
+         "children": [],
+         "properties": {
+          "x": "6486",
+          "y": "0",
+          "width": "1400",
+          "height": "1280",
+          "values": "{\"x\": {\"db\": \"exposure@radii\", \"label\": \"target\"}, \"y\": {\"db\": \"exposure@radii\", \"label\": \"source\"}, \"z\": {\"db\": \"exposure@radii\", \"label\": \"exposure\"}, \"order\": \"as in the table\", \"scale\": \"without the diagonal\", \"keep\": {\"by\": {\"db\": \"exposure@radii\", \"label\": \"source\"}, \"op\": \"\\u2260\", \"value\": \"none\", \"by2\": {\"db\": \"exposure@radii\", \"label\": \"target\"}, \"op2\": \"\\u2260\", \"value2\": \"none\"}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "plot1",
+   "type": "vector-edit",
+   "title": "Mixing index at the radius picked",
+   "config": {
+    "title": "Mixing index at the radius picked",
+    "doc": {
+     "meta": {
+      "title": "Mixing index at the radius picked",
+      "width": 9321,
+      "height": 587
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot1_a",
+       "label": "Mixing index at the radius picked",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-strip",
+         "id": "plot10",
+         "children": [],
+         "properties": {
+          "x": "7921",
+          "y": "0",
+          "width": "1400",
+          "height": "587",
+          "values": "{\"v\": {\"x\": {\"db\": \"by_radius@radii\", \"label\": \"mixing_index\"}, \"group\": {\"db\": \"by_radius@radii\", \"label\": \"batch\"}}, \"s\": {\"median\": \"marked\", \"order\": \"as in the table\", \"minN\": 3}, \"keep\": {\"by\": {\"db\": \"by_radius@radii\", \"label\": \"radius\"}, \"op\": \"=\", \"value\": {\"vroot\": 1, \"vpath\": \"radius\"}}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "plot2",
+   "type": "vector-edit",
+   "title": "One pair in each dataset",
+   "config": {
+    "title": "One pair in each dataset",
+    "doc": {
+     "meta": {
+      "title": "One pair in each dataset",
+      "width": 10756,
+      "height": 1592
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot2_a",
+       "label": "One pair in each dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-dot-plot",
+         "id": "plot20",
+         "children": [],
+         "properties": {
+          "x": "9356",
+          "y": "0",
+          "width": "1400",
+          "height": "1592",
+          "values": "{\"x\": {\"db\": \"exposure_by_dataset@radii\", \"label\": \"target\"}, \"y\": {\"db\": \"exposure_by_dataset@radii\", \"label\": \"name\"}, \"z\": {\"db\": \"exposure_by_dataset@radii\", \"label\": \"exposure\"}, \"sort\": \"by the first\", \"direction\": \"largest at the top\", \"minN\": 1, \"keep\": {\"by\": {\"db\": \"exposure_by_dataset@radii\", \"label\": \"source\"}, \"op\": \"=\", \"value\": {\"vroot\": 1, \"vpath\": \"type\"}, \"by2\": {\"db\": \"exposure_by_dataset@radii\", \"label\": \"target\"}, \"op2\": \"=\", \"value2\": {\"vroot\": 1, \"vpath\": \"neighbour\"}}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "radius_control",
+   "type": "vector-edit",
+   "title": "Radius",
+   "config": {
+    "title": "Radius",
+    "doc": {
+     "meta": {
+      "title": "Radius",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "radius_ca",
+       "label": "Radius",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "radius_ctl",
+         "children": [],
+         "properties": {
+          "kind": "slider",
+          "variable": "radius",
+          "label": "Radius",
+          "dock": "tr",
+          "x": "0",
+          "y": "0",
+          "min": "5",
+          "max": "60",
+          "step": "1",
+          "width": "260"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "type_control",
+   "type": "vector-edit",
+   "title": "Type",
+   "config": {
+    "title": "Type",
+    "doc": {
+     "meta": {
+      "title": "Type",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "type_ca",
+       "label": "Type",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "type_ctl",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "type",
+          "label": "Type",
+          "dock": "tr",
+          "x": "0",
+          "y": "0",
+          "options": "cardiac_mesoderm\ndifferentiation_front\nendoderm\nendothelium\nnmp\nparaxial_mesoderm\npresomitic_mesoderm\nsomite\nspinal_cord"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "neighbour_control",
+   "type": "vector-edit",
+   "title": "Around it",
+   "config": {
+    "title": "Around it",
+    "doc": {
+     "meta": {
+      "title": "Around it",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "neighbour_ca",
+       "label": "Around it",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "neighbour_ctl",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "neighbour",
+          "label": "Around it",
+          "dock": "tr",
+          "x": "0",
+          "y": "0",
+          "options": "cardiac_mesoderm\ndifferentiation_front\nendoderm\nendothelium\nnmp\nparaxial_mesoderm\npresomitic_mesoderm\nsomite\nspinal_cord"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "about",
+   "type": "vector-edit",
+   "title": "Spatial mixing",
+   "config": {
+    "title": "Spatial mixing",
+    "doc": {
+     "meta": {
+      "title": "Spatial mixing",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "about_a",
+       "label": "Spatial mixing",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "about0",
+         "children": [],
+         "properties": {
+          "kind": "note",
+          "dock": "tl",
+          "label": "Spatial mixing",
+          "text": "## What it measures\n\nEvery unit's neighbours within 43 (the tissue coordinates' units), 76.789 on average, in 26 dataset(s). Exposure: the share of a type's neighbours that are each other type, pooled. Mixing index: how often neighbours differ in type against random placement; 0 is random, below 0 the types cluster.\n\n## Here\n\nMixing index -0.5048 to -0.2267. Left out of it: the type(s) 'none'.\n\n## The exposure grid's columns\n\nCM = cardiac mesoderm \u00b7 DF = differentiation front \u00b7 Endod. = endoderm \u00b7 Endot. = endothelium \u00b7 NMP = nmp \u00b7 PaM = paraxial mesoderm \u00b7 PrM = presomitic mesoderm \u00b7 Somite = somite \u00b7 SC = spinal cord\n\nspatial-mixing \u00b7 gastruloid-seqfish \u00b7 radius=43 \u00b7 sweep=5-60 \u00b7 column=cell_type",
+          "folded": "true",
+          "x": "0",
+          "y": "0"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

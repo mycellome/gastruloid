@@ -1,0 +1,3401 @@
+{
+ "meta": {
+  "world": {
+   "x": -60,
+   "y": -60,
+   "w": 8006,
+   "h": 6610
+  },
+  "views": [
+   {
+    "id": "overview",
+    "name": "Everything",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 8006,
+     "h": 6610
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "fig0",
+    "name": "Mixing index per dataset",
+    "rect": {
+     "x": 3556,
+     "y": -60,
+     "w": 1520,
+     "h": 436
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot0",
+    "name": "Exposure, pooled",
+    "rect": {
+     "x": 4991,
+     "y": -60,
+     "w": 1520,
+     "h": 1400
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "plot1",
+    "name": "One pair in each dataset",
+    "rect": {
+     "x": 6426,
+     "y": -60,
+     "w": 1520,
+     "h": 1712
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "one",
+    "name": "One dataset, large",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 3648,
+     "h": 3670
+    },
+    "transition": "zoom",
+    "notes": "the dataset picked in the Dataset list (top right), as one large map"
+   },
+   {
+    "id": "m0",
+    "name": "20240209-roi2",
+    "rect": {
+     "x": -60,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m1",
+    "name": "20240924-roi10",
+    "rect": {
+     "x": 876,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m2",
+    "name": "20240924-roi12",
+    "rect": {
+     "x": 1812,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m3",
+    "name": "20240924-roi13",
+    "rect": {
+     "x": 2748,
+     "y": -60,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m4",
+    "name": "20240924-roi6",
+    "rect": {
+     "x": -60,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m5",
+    "name": "20240924-roi7",
+    "rect": {
+     "x": 876,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m6",
+    "name": "20240924-roi8",
+    "rect": {
+     "x": 1812,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m7",
+    "name": "20240924-roi9",
+    "rect": {
+     "x": 2748,
+     "y": 898,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m8",
+    "name": "20250507-roi1",
+    "rect": {
+     "x": -60,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m9",
+    "name": "20250507-roi10",
+    "rect": {
+     "x": 876,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m10",
+    "name": "20250507-roi11",
+    "rect": {
+     "x": 1812,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m11",
+    "name": "20250507-roi12",
+    "rect": {
+     "x": 2748,
+     "y": 1856,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m12",
+    "name": "20250507-roi13",
+    "rect": {
+     "x": -60,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m13",
+    "name": "20250507-roi14",
+    "rect": {
+     "x": 876,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m14",
+    "name": "20250507-roi15",
+    "rect": {
+     "x": 1812,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m15",
+    "name": "20250507-roi16",
+    "rect": {
+     "x": 2748,
+     "y": 2814,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m16",
+    "name": "20250507-roi17",
+    "rect": {
+     "x": -60,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m17",
+    "name": "20250507-roi18",
+    "rect": {
+     "x": 876,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m18",
+    "name": "20250507-roi2",
+    "rect": {
+     "x": 1812,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m19",
+    "name": "20250507-roi3",
+    "rect": {
+     "x": 2748,
+     "y": 3772,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m20",
+    "name": "20250507-roi4",
+    "rect": {
+     "x": -60,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m21",
+    "name": "20250507-roi5",
+    "rect": {
+     "x": 876,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m22",
+    "name": "20250507-roi6",
+    "rect": {
+     "x": 1812,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m23",
+    "name": "20250507-roi7",
+    "rect": {
+     "x": 2748,
+     "y": 4730,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m24",
+    "name": "20250507-roi8",
+    "rect": {
+     "x": -60,
+     "y": 5688,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   },
+   {
+    "id": "m25",
+    "name": "20250507-roi9",
+    "rect": {
+     "x": 876,
+     "y": 5688,
+     "w": 840,
+     "h": 862
+    },
+    "transition": "zoom"
+   }
+  ],
+  "sc": {
+   "format": "sc-canvas",
+   "version": 1,
+   "made_by": "spatial-mixing on gastruloid-seqfish",
+   "expect": {
+    "m0": {
+     "x": 0,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m1": {
+     "x": 936,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m2": {
+     "x": 1872,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m3": {
+     "x": 2808,
+     "y": 0,
+     "w": 720,
+     "h": 742
+    },
+    "m4": {
+     "x": 0,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m5": {
+     "x": 936,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m6": {
+     "x": 1872,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m7": {
+     "x": 2808,
+     "y": 958,
+     "w": 720,
+     "h": 742
+    },
+    "m8": {
+     "x": 0,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m9": {
+     "x": 936,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m10": {
+     "x": 1872,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m11": {
+     "x": 2808,
+     "y": 1916,
+     "w": 720,
+     "h": 742
+    },
+    "m12": {
+     "x": 0,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m13": {
+     "x": 936,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m14": {
+     "x": 1872,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m15": {
+     "x": 2808,
+     "y": 2874,
+     "w": 720,
+     "h": 742
+    },
+    "m16": {
+     "x": 0,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m17": {
+     "x": 936,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m18": {
+     "x": 1872,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m19": {
+     "x": 2808,
+     "y": 3832,
+     "w": 720,
+     "h": 742
+    },
+    "m20": {
+     "x": 0,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m21": {
+     "x": 936,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m22": {
+     "x": 1872,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m23": {
+     "x": 2808,
+     "y": 4790,
+     "w": 720,
+     "h": 742
+    },
+    "m24": {
+     "x": 0,
+     "y": 5748,
+     "w": 720,
+     "h": 742
+    },
+    "m25": {
+     "x": 936,
+     "y": 5748,
+     "w": 720,
+     "h": 742
+    },
+    "fig0": {
+     "x": 3616,
+     "y": 0,
+     "w": 1400,
+     "h": 316
+    }
+   }
+  },
+  "globals": {
+   "variables": [
+    {
+     "name": "dataset",
+     "type": "string",
+     "value": "All maps"
+    },
+    {
+     "name": "type",
+     "type": "string",
+     "value": "cardiac_mesoderm"
+    },
+    {
+     "name": "neighbour",
+     "type": "string",
+     "value": "differentiation_front"
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "id": "m0",
+   "type": "cell-embedding",
+   "title": "20240209-roi2",
+   "config": {
+    "title": "20240209-roi2",
+    "cells": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240209-roi2",
+    "column": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m1",
+   "type": "cell-embedding",
+   "title": "20240924-roi10",
+   "config": {
+    "title": "20240924-roi10",
+    "cells": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi10",
+    "column": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m2",
+   "type": "cell-embedding",
+   "title": "20240924-roi12",
+   "config": {
+    "title": "20240924-roi12",
+    "cells": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi12",
+    "column": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m3",
+   "type": "cell-embedding",
+   "title": "20240924-roi13",
+   "config": {
+    "title": "20240924-roi13",
+    "cells": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 0,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi13",
+    "column": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m4",
+   "type": "cell-embedding",
+   "title": "20240924-roi6",
+   "config": {
+    "title": "20240924-roi6",
+    "cells": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi6",
+    "column": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m5",
+   "type": "cell-embedding",
+   "title": "20240924-roi7",
+   "config": {
+    "title": "20240924-roi7",
+    "cells": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi7",
+    "column": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m6",
+   "type": "cell-embedding",
+   "title": "20240924-roi8",
+   "config": {
+    "title": "20240924-roi8",
+    "cells": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi8",
+    "column": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m7",
+   "type": "cell-embedding",
+   "title": "20240924-roi9",
+   "config": {
+    "title": "20240924-roi9",
+    "cells": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 958,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi9",
+    "column": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m8",
+   "type": "cell-embedding",
+   "title": "20250507-roi1",
+   "config": {
+    "title": "20250507-roi1",
+    "cells": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi1",
+    "column": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m9",
+   "type": "cell-embedding",
+   "title": "20250507-roi10",
+   "config": {
+    "title": "20250507-roi10",
+    "cells": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi10",
+    "column": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m10",
+   "type": "cell-embedding",
+   "title": "20250507-roi11",
+   "config": {
+    "title": "20250507-roi11",
+    "cells": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi11",
+    "column": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m11",
+   "type": "cell-embedding",
+   "title": "20250507-roi12",
+   "config": {
+    "title": "20250507-roi12",
+    "cells": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 1916,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi12",
+    "column": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m12",
+   "type": "cell-embedding",
+   "title": "20250507-roi13",
+   "config": {
+    "title": "20250507-roi13",
+    "cells": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi13",
+    "column": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m13",
+   "type": "cell-embedding",
+   "title": "20250507-roi14",
+   "config": {
+    "title": "20250507-roi14",
+    "cells": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi14",
+    "column": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m14",
+   "type": "cell-embedding",
+   "title": "20250507-roi15",
+   "config": {
+    "title": "20250507-roi15",
+    "cells": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi15",
+    "column": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m15",
+   "type": "cell-embedding",
+   "title": "20250507-roi16",
+   "config": {
+    "title": "20250507-roi16",
+    "cells": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 2874,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi16",
+    "column": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m16",
+   "type": "cell-embedding",
+   "title": "20250507-roi17",
+   "config": {
+    "title": "20250507-roi17",
+    "cells": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi17",
+    "column": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m17",
+   "type": "cell-embedding",
+   "title": "20250507-roi18",
+   "config": {
+    "title": "20250507-roi18",
+    "cells": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi18",
+    "column": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m18",
+   "type": "cell-embedding",
+   "title": "20250507-roi2",
+   "config": {
+    "title": "20250507-roi2",
+    "cells": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi2",
+    "column": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m19",
+   "type": "cell-embedding",
+   "title": "20250507-roi3",
+   "config": {
+    "title": "20250507-roi3",
+    "cells": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 3832,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi3",
+    "column": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m20",
+   "type": "cell-embedding",
+   "title": "20250507-roi4",
+   "config": {
+    "title": "20250507-roi4",
+    "cells": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi4",
+    "column": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m21",
+   "type": "cell-embedding",
+   "title": "20250507-roi5",
+   "config": {
+    "title": "20250507-roi5",
+    "cells": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi5",
+    "column": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m22",
+   "type": "cell-embedding",
+   "title": "20250507-roi6",
+   "config": {
+    "title": "20250507-roi6",
+    "cells": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 1872,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi6",
+    "column": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m23",
+   "type": "cell-embedding",
+   "title": "20250507-roi7",
+   "config": {
+    "title": "20250507-roi7",
+    "cells": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 2808,
+    "y": 4790,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi7",
+    "column": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m24",
+   "type": "cell-embedding",
+   "title": "20250507-roi8",
+   "config": {
+    "title": "20250507-roi8",
+    "cells": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 5748,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi8",
+    "column": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m25",
+   "type": "cell-embedding",
+   "title": "20250507-roi9",
+   "config": {
+    "title": "20250507-roi9",
+    "cells": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 936,
+    "y": 5748,
+    "size": 720,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi9",
+    "column": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "All maps"
+   }
+  },
+  {
+   "id": "m0_one",
+   "type": "cell-embedding",
+   "title": "20240209-roi2",
+   "config": {
+    "title": "20240209-roi2",
+    "cells": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240209-roi2",
+    "column": {
+     "db": "gastruloid-20240209-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240209-roi2"
+   }
+  },
+  {
+   "id": "m1_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi10",
+   "config": {
+    "title": "20240924-roi10",
+    "cells": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi10",
+    "column": {
+     "db": "gastruloid-20240924-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi10"
+   }
+  },
+  {
+   "id": "m2_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi12",
+   "config": {
+    "title": "20240924-roi12",
+    "cells": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi12",
+    "column": {
+     "db": "gastruloid-20240924-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi12"
+   }
+  },
+  {
+   "id": "m3_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi13",
+   "config": {
+    "title": "20240924-roi13",
+    "cells": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi13",
+    "column": {
+     "db": "gastruloid-20240924-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi13"
+   }
+  },
+  {
+   "id": "m4_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi6",
+   "config": {
+    "title": "20240924-roi6",
+    "cells": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi6",
+    "column": {
+     "db": "gastruloid-20240924-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi6"
+   }
+  },
+  {
+   "id": "m5_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi7",
+   "config": {
+    "title": "20240924-roi7",
+    "cells": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi7",
+    "column": {
+     "db": "gastruloid-20240924-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi7"
+   }
+  },
+  {
+   "id": "m6_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi8",
+   "config": {
+    "title": "20240924-roi8",
+    "cells": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi8",
+    "column": {
+     "db": "gastruloid-20240924-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi8"
+   }
+  },
+  {
+   "id": "m7_one",
+   "type": "cell-embedding",
+   "title": "20240924-roi9",
+   "config": {
+    "title": "20240924-roi9",
+    "cells": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20240924-roi9",
+    "column": {
+     "db": "gastruloid-20240924-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20240924-roi9"
+   }
+  },
+  {
+   "id": "m8_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi1",
+   "config": {
+    "title": "20250507-roi1",
+    "cells": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi1",
+    "column": {
+     "db": "gastruloid-20250507-roi1/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi1"
+   }
+  },
+  {
+   "id": "m9_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi10",
+   "config": {
+    "title": "20250507-roi10",
+    "cells": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi10",
+    "column": {
+     "db": "gastruloid-20250507-roi10/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi10"
+   }
+  },
+  {
+   "id": "m10_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi11",
+   "config": {
+    "title": "20250507-roi11",
+    "cells": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi11",
+    "column": {
+     "db": "gastruloid-20250507-roi11/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi11"
+   }
+  },
+  {
+   "id": "m11_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi12",
+   "config": {
+    "title": "20250507-roi12",
+    "cells": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi12",
+    "column": {
+     "db": "gastruloid-20250507-roi12/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi12"
+   }
+  },
+  {
+   "id": "m12_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi13",
+   "config": {
+    "title": "20250507-roi13",
+    "cells": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi13",
+    "column": {
+     "db": "gastruloid-20250507-roi13/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi13"
+   }
+  },
+  {
+   "id": "m13_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi14",
+   "config": {
+    "title": "20250507-roi14",
+    "cells": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi14",
+    "column": {
+     "db": "gastruloid-20250507-roi14/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi14"
+   }
+  },
+  {
+   "id": "m14_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi15",
+   "config": {
+    "title": "20250507-roi15",
+    "cells": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi15",
+    "column": {
+     "db": "gastruloid-20250507-roi15/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi15"
+   }
+  },
+  {
+   "id": "m15_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi16",
+   "config": {
+    "title": "20250507-roi16",
+    "cells": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi16",
+    "column": {
+     "db": "gastruloid-20250507-roi16/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi16"
+   }
+  },
+  {
+   "id": "m16_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi17",
+   "config": {
+    "title": "20250507-roi17",
+    "cells": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi17",
+    "column": {
+     "db": "gastruloid-20250507-roi17/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi17"
+   }
+  },
+  {
+   "id": "m17_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi18",
+   "config": {
+    "title": "20250507-roi18",
+    "cells": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi18",
+    "column": {
+     "db": "gastruloid-20250507-roi18/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi18"
+   }
+  },
+  {
+   "id": "m18_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi2",
+   "config": {
+    "title": "20250507-roi2",
+    "cells": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi2",
+    "column": {
+     "db": "gastruloid-20250507-roi2/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi2"
+   }
+  },
+  {
+   "id": "m19_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi3",
+   "config": {
+    "title": "20250507-roi3",
+    "cells": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi3",
+    "column": {
+     "db": "gastruloid-20250507-roi3/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi3"
+   }
+  },
+  {
+   "id": "m20_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi4",
+   "config": {
+    "title": "20250507-roi4",
+    "cells": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi4",
+    "column": {
+     "db": "gastruloid-20250507-roi4/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi4"
+   }
+  },
+  {
+   "id": "m21_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi5",
+   "config": {
+    "title": "20250507-roi5",
+    "cells": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi5",
+    "column": {
+     "db": "gastruloid-20250507-roi5/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi5"
+   }
+  },
+  {
+   "id": "m22_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi6",
+   "config": {
+    "title": "20250507-roi6",
+    "cells": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi6",
+    "column": {
+     "db": "gastruloid-20250507-roi6/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi6"
+   }
+  },
+  {
+   "id": "m23_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi7",
+   "config": {
+    "title": "20250507-roi7",
+    "cells": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi7",
+    "column": {
+     "db": "gastruloid-20250507-roi7/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi7"
+   }
+  },
+  {
+   "id": "m24_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi8",
+   "config": {
+    "title": "20250507-roi8",
+    "cells": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi8",
+    "column": {
+     "db": "gastruloid-20250507-roi8/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi8"
+   }
+  },
+  {
+   "id": "m25_one",
+   "type": "cell-embedding",
+   "title": "20250507-roi9",
+   "config": {
+    "title": "20250507-roi9",
+    "cells": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "x": "tissue_x",
+     "y": "tissue_y",
+     "type": "label"
+    },
+    "x": 0,
+    "y": 0,
+    "size": 3528,
+    "layout": "tissue",
+    "dock": false,
+    "color": "column",
+    "colKind": "cat",
+    "colTitle": "20250507-roi9",
+    "column": {
+     "db": "gastruloid-20250507-roi9/layout",
+     "label": "label"
+    }
+   },
+   "showWhen": {
+    "variable": "dataset",
+    "is": "20250507-roi9"
+   }
+  },
+  {
+   "id": "dataset_switch",
+   "type": "vector-edit",
+   "title": "Dataset",
+   "config": {
+    "title": "Dataset",
+    "doc": {
+     "meta": {
+      "title": "Dataset",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "dataset_a",
+       "label": "Dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "dataset_pick",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "dataset",
+          "label": "Dataset",
+          "options": "All maps\n20240209-roi2\n20240924-roi10\n20240924-roi12\n20240924-roi13\n20240924-roi6\n20240924-roi7\n20240924-roi8\n20240924-roi9\n20250507-roi1\n20250507-roi10\n20250507-roi11\n20250507-roi12\n20250507-roi13\n20250507-roi14\n20250507-roi15\n20250507-roi16\n20250507-roi17\n20250507-roi18\n20250507-roi2\n20250507-roi3\n20250507-roi4\n20250507-roi5\n20250507-roi6\n20250507-roi7\n20250507-roi8\n20250507-roi9",
+          "dock": "tr",
+          "x": "0",
+          "y": "0"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "fig0",
+   "type": "vector-edit",
+   "title": "Mixing index per dataset",
+   "config": {
+    "title": "Mixing index per dataset",
+    "doc": {
+     "meta": {
+      "title": "Mixing index per dataset",
+      "width": 5016,
+      "height": 316
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "fig0_a",
+       "label": "Mixing index per dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "rect",
+         "id": "fig0c",
+         "children": [],
+         "properties": {
+          "x": "3616",
+          "y": "0",
+          "width": "1400",
+          "height": "316",
+          "fill": "#ffffff",
+          "stroke": "#d0d4da",
+          "stroke-width": "2",
+          "rx": "4"
+         }
+        },
+        {
+         "tagName": "g",
+         "id": "fig0g",
+         "properties": {
+          "transform": "translate(3642.86,6.00) scale(2.17143)",
+          "font-family": "sans-serif"
+         },
+         "children": [
+          {
+           "tagName": "rect",
+           "id": "fig01",
+           "properties": {
+            "data-role": "surface",
+            "width": "620",
+            "height": "140",
+            "fill": "white"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig02",
+           "properties": {
+            "data-role": "title",
+            "x": "8",
+            "y": "16",
+            "font-size": "11",
+            "text-anchor": "start",
+            "font-weight": "bold"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "Mixing index per dataset (r = 43)"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig03",
+           "properties": {
+            "x1": "556.9",
+            "x2": "556.9",
+            "y1": "28",
+            "y2": "96",
+            "stroke": "#999",
+            "stroke-dasharray": "3 3"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig04",
+           "properties": {
+            "data-role": "label",
+            "x": "556.9230769230769",
+            "y": "26",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "random"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig05",
+           "properties": {
+            "x1": "40",
+            "x2": "600",
+            "y1": "98",
+            "y2": "98",
+            "stroke": "#bbb"
+           },
+           "children": []
+          },
+          {
+           "tagName": "line",
+           "id": "fig06",
+           "properties": {
+            "x1": "40.0",
+            "x2": "40.0",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig07",
+           "properties": {
+            "data-role": "tick",
+            "x": "40.0",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.6"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig08",
+           "properties": {
+            "x1": "126.2",
+            "x2": "126.2",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig09",
+           "properties": {
+            "data-role": "tick",
+            "x": "126.15384615384613",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.5"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig010",
+           "properties": {
+            "x1": "212.3",
+            "x2": "212.3",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig011",
+           "properties": {
+            "data-role": "tick",
+            "x": "212.30769230769226",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.4"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig012",
+           "properties": {
+            "x1": "298.5",
+            "x2": "298.5",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig013",
+           "properties": {
+            "data-role": "tick",
+            "x": "298.46153846153845",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.3"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig014",
+           "properties": {
+            "x1": "384.6",
+            "x2": "384.6",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig015",
+           "properties": {
+            "data-role": "tick",
+            "x": "384.6153846153846",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.2"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig016",
+           "properties": {
+            "x1": "470.8",
+            "x2": "470.8",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig017",
+           "properties": {
+            "data-role": "tick",
+            "x": "470.7692307692307",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "-0.1"
+            }
+           ]
+          },
+          {
+           "tagName": "line",
+           "id": "fig018",
+           "properties": {
+            "x1": "556.9",
+            "x2": "556.9",
+            "y1": "98",
+            "y2": "102",
+            "stroke": "#888"
+           },
+           "children": []
+          },
+          {
+           "tagName": "text",
+           "id": "fig019",
+           "properties": {
+            "data-role": "tick",
+            "x": "556.9230769230769",
+            "y": "114",
+            "font-size": "9",
+            "text-anchor": "middle"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "0.0"
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig021",
+           "properties": {
+            "data-role": "point",
+            "cx": "122.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig021",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi5: -0.505"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig023",
+           "properties": {
+            "data-role": "point",
+            "cx": "157.1",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig023",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi4: -0.464"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig025",
+           "properties": {
+            "data-role": "point",
+            "cx": "157.8",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig025",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi2: -0.463"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig027",
+           "properties": {
+            "data-role": "point",
+            "cx": "174.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig027",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi1: -0.445"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig029",
+           "properties": {
+            "data-role": "point",
+            "cx": "178.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig029",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi15: -0.440"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig031",
+           "properties": {
+            "data-role": "point",
+            "cx": "186.9",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig031",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi6: -0.429"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig033",
+           "properties": {
+            "data-role": "point",
+            "cx": "190.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig033",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi9: -0.426"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig035",
+           "properties": {
+            "data-role": "point",
+            "cx": "194.8",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig035",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi13: -0.420"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig037",
+           "properties": {
+            "data-role": "point",
+            "cx": "196.6",
+            "cy": "58",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig037",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi11: -0.418"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig039",
+           "properties": {
+            "data-role": "point",
+            "cx": "199.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig039",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi8: -0.415"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig041",
+           "properties": {
+            "data-role": "point",
+            "cx": "217.4",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig041",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi12: -0.394"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig043",
+           "properties": {
+            "data-role": "point",
+            "cx": "226.0",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig043",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi7: -0.384"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig045",
+           "properties": {
+            "data-role": "point",
+            "cx": "227.3",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig045",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi16: -0.383"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig047",
+           "properties": {
+            "data-role": "point",
+            "cx": "236.0",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig047",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi10: -0.372"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig049",
+           "properties": {
+            "data-role": "point",
+            "cx": "240.6",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig049",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi6: -0.367"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig051",
+           "properties": {
+            "data-role": "point",
+            "cx": "240.8",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig051",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi10: -0.367"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig053",
+           "properties": {
+            "data-role": "point",
+            "cx": "241.6",
+            "cy": "58",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig053",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi17: -0.366"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig055",
+           "properties": {
+            "data-role": "point",
+            "cx": "244.2",
+            "cy": "48",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig055",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi14: -0.363"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig057",
+           "properties": {
+            "data-role": "point",
+            "cx": "247.4",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig057",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi18: -0.359"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig059",
+           "properties": {
+            "data-role": "point",
+            "cx": "260.3",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig059",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20250507-roi3: -0.344"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig061",
+           "properties": {
+            "data-role": "point",
+            "cx": "293.3",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig061",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi8: -0.306"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig063",
+           "properties": {
+            "data-role": "point",
+            "cx": "295.5",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig063",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi13: -0.303"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig065",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.6",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig065",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi12: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig067",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.7",
+            "cy": "78",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig067",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240209-roi2: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig069",
+           "properties": {
+            "data-role": "point",
+            "cx": "321.9",
+            "cy": "68",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig069",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi9: -0.273"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "circle",
+           "id": "fig071",
+           "properties": {
+            "data-role": "point",
+            "cx": "361.6",
+            "cy": "88",
+            "r": "4.5",
+            "fill": "#4c78a8",
+            "fill-opacity": "0.8",
+            "stroke": "#fff",
+            "stroke-width": "0.8"
+           },
+           "children": [
+            {
+             "tagName": "title",
+             "id": "fig071",
+             "properties": {},
+             "children": [
+              {
+               "type": "text",
+               "value": "gastruloid-20240924-roi7: -0.227"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig072",
+           "properties": {
+            "data-role": "label",
+            "x": "40",
+            "y": "130",
+            "font-size": "9",
+            "text-anchor": "start"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "\u2190 types more clustered"
+            }
+           ]
+          },
+          {
+           "tagName": "text",
+           "id": "fig073",
+           "properties": {
+            "data-role": "label",
+            "x": "600",
+            "y": "130",
+            "font-size": "9",
+            "text-anchor": "end"
+           },
+           "children": [
+            {
+             "type": "text",
+             "value": "more mixed \u2192"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "plot0",
+   "type": "vector-edit",
+   "title": "Exposure, pooled",
+   "config": {
+    "title": "Exposure, pooled",
+    "doc": {
+     "meta": {
+      "title": "Exposure, pooled",
+      "width": 6451,
+      "height": 1280
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot0_a",
+       "label": "Exposure, pooled",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-sorted-heatmap",
+         "id": "plot00",
+         "children": [],
+         "properties": {
+          "x": "5051",
+          "y": "0",
+          "width": "1400",
+          "height": "1280",
+          "values": "{\"x\": {\"db\": \"exposure@r43\", \"label\": \"target\"}, \"y\": {\"db\": \"exposure@r43\", \"label\": \"source\"}, \"z\": {\"db\": \"exposure@r43\", \"label\": \"exposure\"}, \"order\": \"as in the table\", \"scale\": \"without the diagonal\", \"keep\": {\"by\": {\"db\": \"exposure@r43\", \"label\": \"source\"}, \"op\": \"\\u2260\", \"value\": \"none\", \"by2\": {\"db\": \"exposure@r43\", \"label\": \"target\"}, \"op2\": \"\\u2260\", \"value2\": \"none\"}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "plot1",
+   "type": "vector-edit",
+   "title": "One pair in each dataset",
+   "config": {
+    "title": "One pair in each dataset",
+    "doc": {
+     "meta": {
+      "title": "One pair in each dataset",
+      "width": 7886,
+      "height": 1592
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "plot1_a",
+       "label": "One pair in each dataset",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-plot-dot-plot",
+         "id": "plot10",
+         "children": [],
+         "properties": {
+          "x": "6486",
+          "y": "0",
+          "width": "1400",
+          "height": "1592",
+          "values": "{\"x\": {\"db\": \"exposure_by_dataset@r43\", \"label\": \"target\"}, \"y\": {\"db\": \"exposure_by_dataset@r43\", \"label\": \"name\"}, \"z\": {\"db\": \"exposure_by_dataset@r43\", \"label\": \"exposure\"}, \"sort\": \"by the first\", \"direction\": \"largest at the top\", \"minN\": 1, \"keep\": {\"by\": {\"db\": \"exposure_by_dataset@r43\", \"label\": \"source\"}, \"op\": \"=\", \"value\": {\"vroot\": 1, \"vpath\": \"type\"}, \"by2\": {\"db\": \"exposure_by_dataset@r43\", \"label\": \"target\"}, \"op2\": \"=\", \"value2\": {\"vroot\": 1, \"vpath\": \"neighbour\"}}, \"caption\": \"methods\"}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "type_control",
+   "type": "vector-edit",
+   "title": "Type",
+   "config": {
+    "title": "Type",
+    "doc": {
+     "meta": {
+      "title": "Type",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "type_ca",
+       "label": "Type",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "type_ctl",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "type",
+          "label": "Type",
+          "dock": "tr",
+          "x": "0",
+          "y": "0",
+          "options": "cardiac_mesoderm\ndifferentiation_front\nendoderm\nendothelium\nnmp\nparaxial_mesoderm\npresomitic_mesoderm\nsomite\nspinal_cord"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "neighbour_control",
+   "type": "vector-edit",
+   "title": "Around it",
+   "config": {
+    "title": "Around it",
+    "doc": {
+     "meta": {
+      "title": "Around it",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "neighbour_ca",
+       "label": "Around it",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "neighbour_ctl",
+         "children": [],
+         "properties": {
+          "kind": "dropdown",
+          "variable": "neighbour",
+          "label": "Around it",
+          "dock": "tr",
+          "x": "0",
+          "y": "0",
+          "options": "cardiac_mesoderm\ndifferentiation_front\nendoderm\nendothelium\nnmp\nparaxial_mesoderm\npresomitic_mesoderm\nsomite\nspinal_cord"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "about",
+   "type": "vector-edit",
+   "title": "Spatial mixing",
+   "config": {
+    "title": "Spatial mixing",
+    "doc": {
+     "meta": {
+      "title": "Spatial mixing",
+      "width": 1,
+      "height": 1
+     },
+     "defs": [],
+     "layers": [
+      {
+       "id": "about_a",
+       "label": "Spatial mixing",
+       "visible": true,
+       "locked": false,
+       "elements": [
+        {
+         "tagName": "nx-control",
+         "id": "about0",
+         "children": [],
+         "properties": {
+          "kind": "note",
+          "dock": "tl",
+          "label": "Spatial mixing",
+          "text": "## What it measures\n\nEvery unit's neighbours within 43 (the tissue coordinates' units), 76.789 on average, in 26 dataset(s). Exposure: the share of a type's neighbours that are each other type, pooled. Mixing index: how often neighbours differ in type against random placement; 0 is random, below 0 the types cluster.\n\n## Here\n\nMixing index -0.5048 to -0.2267. Left out of it: the type(s) 'none'.\n\n## The exposure grid's columns\n\nCM = cardiac mesoderm \u00b7 DF = differentiation front \u00b7 Endod. = endoderm \u00b7 Endot. = endothelium \u00b7 NMP = nmp \u00b7 PaM = paraxial mesoderm \u00b7 PrM = presomitic mesoderm \u00b7 Somite = somite \u00b7 SC = spinal cord\n\nspatial-mixing \u00b7 gastruloid-seqfish \u00b7 radius=43 \u00b7 column=cell_type",
+          "folded": "true",
+          "x": "0",
+          "y": "0"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

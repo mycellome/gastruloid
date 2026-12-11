@@ -1,0 +1,37 @@
+{
+ "title": "gastruloid-20250507-roi16",
+ "sources": [
+  {
+   "label": "none",
+   "mode": 3
+  },
+  {
+   "label": "meta",
+   "mode": 0,
+   "URI": "meta.csv.gz"
+  },
+  {
+   "label": "gene",
+   "mode": 1,
+   "URI": "data.tidx"
+  },
+  {
+   "label": "pca",
+   "mode": 0,
+   "URI": "pca.csv.gz"
+  },
+  {
+   "label": "pca_viz",
+   "mode": 0,
+   "URI": "pca.viz.csv.gz"
+  },
+  {
+   "label": "layout",
+   "mode": 0,
+   "URI": "src.layout.csv.gz",
+   "derived": "gastruloid-20250507-roi16/cell-layout"
+  }
+ ],
+ "root": "",
+ "markers": "markers.csv.gz"
+}
