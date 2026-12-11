@@ -25,7 +25,7 @@
 //   `state` needs the page loaded), unless the reader has moved off it.
 
 export const PROTOCOL = 1
-export const VERSION = "1.2.0"
+export const VERSION = "1.3.0"
 
 const isRect = r => !!(r && [r.x, r.y, r.w, r.h].every(Number.isFinite) && r.w > 0 && r.h > 0)
 
@@ -115,6 +115,22 @@ export function rxStory(iframe, steps, { line = 0.5, on = "on", onStep = null, o
   const c = canvas || rxEmbed(iframe, { ...(timeout ? { timeout } : {}), win })
   const viewOf = el => el.dataset?.v ?? el.dataset?.view ?? el.getAttribute?.("data-v")
   let cur = -1, away = false
+  // A step the PAGE went to (go: a link to a step, the outline, a key) is HELD against the scroll's own picks until the
+  // reader does something (wheel, touch, a key, a pointer) or it leaves the screen: the page scrolls it into place, but
+  // the layout may still be settling (fonts, a picture, the sticky stage), and the line then lay on the next step —
+  // a link to step 2 opened on step 3, one phone open in five (1.3). It also keeps a smooth scroll from flashing the
+  // steps it passes.
+  let held = -1
+  const release = () => { held = -1 }
+  const INPUT = ["wheel", "touchstart", "keydown", "pointerdown"]
+  INPUT.forEach(t => win?.addEventListener?.(t, release, { passive: true, capture: true }))
+  const holding = () => {
+    if (held < 0) return false
+    const r = list[held]?.getBoundingClientRect?.(), h = win?.innerHeight || 0
+    if (!r || !h || (r.bottom > 0 && r.top < h)) return true
+    held = -1                                        // scrolled off the screen: the scroll decides again
+    return false
+  }
   function go(i, again = false) {
     if (i < 0 || i >= list.length || (i === cur && !again)) return
     cur = i
@@ -136,7 +152,7 @@ export function rxStory(iframe, steps, { line = 0.5, on = "on", onStep = null, o
   if (Observer && list.length) {
     io = new Observer(es => {
       const hit = es.filter(e => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
-      if (hit) go(list.indexOf(hit.target))
+      if (hit && !holding()) go(list.indexOf(hit.target))
     }, { rootMargin: `-${pct}% 0px -${Math.max(0, 100 - pct - 1)}% 0px`, threshold: [0, 0.01] })
     list.forEach(el => io.observe(el))
   }
@@ -146,7 +162,7 @@ export function rxStory(iframe, steps, { line = 0.5, on = "on", onStep = null, o
   const pick = () => {
     raf = 0
     const y = (win?.innerHeight || 0) * Math.max(0, Math.min(1, line))
-    if (!y) return
+    if (!y || holding()) return
     let at = -1
     for (let i = 0; i < list.length; i++) {
       const r = list[i].getBoundingClientRect?.(); if (!r) continue
@@ -164,7 +180,11 @@ export function rxStory(iframe, steps, { line = 0.5, on = "on", onStep = null, o
   // then lost. Not if the reader has moved the canvas off it meanwhile; onStep isn't called again.
   c.ready?.then?.(() => { if (cur >= 0 && !away) c.go(viewOf(list[cur])).catch(() => {}) }, () => {})
   return {
-    canvas: c, go: i => go(i, true), current: () => cur, back: () => go(cur, true),
-    destroy() { io?.disconnect(); win?.removeEventListener?.("scroll", onScroll); clicks.forEach(f => f()); offView(); if (!canvas) c.destroy() },
+    canvas: c, go: i => { go(i, true); if (i >= 0 && i < list.length) held = i }, current: () => cur, back: () => go(cur, true),
+    destroy() {
+      io?.disconnect(); win?.removeEventListener?.("scroll", onScroll); clicks.forEach(f => f()); offView()
+      INPUT.forEach(t => win?.removeEventListener?.(t, release, { capture: true }))
+      if (!canvas) c.destroy()
+    },
   }
 }

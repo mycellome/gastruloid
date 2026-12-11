@@ -85,6 +85,8 @@ main.chapter { display: grid; grid-template-columns: minmax(320px, 38%) 1fr; gap
 .byline { font: 14px/1.5 var(--sans); color: var(--muted) }
 article.plain { max-width: 980px; margin: 0 auto; padding: 6vh 24px 12vh }
 article.plain h1 { font-size: 40px; line-height: 1.1 }
+/* the ledger scrolls sideways in its own box on a narrow screen — it widened the whole page to 507px on a phone */
+.tablewrap { overflow-x: auto; max-width: 100% }
 table.ledger { width: 100%; border-collapse: collapse; font: 14px/1.45 var(--sans) }
 table.ledger th, table.ledger td { text-align: left; vertical-align: top; padding: 9px 8px; border-top: 1px solid var(--rule) }
 table.ledger th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted) }
